@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baxshichilik Markazi</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta name="claude:search" content="Baxshichilik Markazi veb-sayti: tog‘ etagida o‘tov oldida terma aytayotgan baxshilar surati, o‘tov eshigi bosilganda ochiladigan 360° o‘tov-muzey (cholg‘ular, sandiq, chopon, egar), kun va tun rejimi, o‘zbek, rus va ingliz tillari; sarlavha va pastki qismda dumaloq ko‘k-oltin do‘mbirali logotip. Bitta sahifada markaz haqida, baxshichilik maktablari, termalar arxivi, tadbirlar, ta’lim va aloqa bo‘limlari; tadbirlar, arxiv va aloqa ma’lumotlarini o‘zgartiradigan admin panel faqat #admin havolasi va login-parol orqali ochiladi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--bar:#FAF8F4;--ink:#1A1A1A;--mute:#5B5650;--line:#ECE7DD;--accent:#A23B22;--gold:#F2CD86;--gold2:#C9A24B;--deep:#17203B}
+:root[data-mode=night]{--bg:#0E1428;--bar:#111833;--ink:#F3EDE2;--mute:#B8B2A6;--line:#26304F;--deep:#0A0F22}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;transition:background-color .4s,color .4s}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--bar);border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.top .in,.head .in{max-width:1280px;margin:0 auto;padding:6px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.top .l{display:flex;flex-wrap:wrap;gap:18px}
+.top .r{display:flex;align-items:center;gap:2px}
+.ic{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;color:var(--mute);border-radius:6px}
+.ic:hover{color:var(--accent)}
+.sep{width:1px;height:18px;background:var(--line);margin:0 8px}
+.mode{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:transparent;font-size:13px;font-weight:700;margin-right:6px}
+.lang{min-width:38px;height:32px;border:0;border-radius:6px;background:transparent;color:var(--mute);font-size:12px;font-weight:700}
+.lang[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.head{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);transition:background-color .4s}
+.head .in{padding:14px 24px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo b{display:block;font:600 20px/1.2 Lora,serif}
+.logo small{font-size:13px;color:var(--mute)}
+.nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;font-weight:600}
+.nav a{padding:8px 0}.nav a:hover{color:var(--accent)}
+.nav a[aria-current=true]{color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+</style>
+<div class="top"><div class="in">
+  <div class="l"><span data-c="phone">+998 71 000-00-00</span><span data-c="email">info@baxshichilik.uz</span><a href="#" data-t="blind">Ko‘zi ojizlar uchun</a></div>
+  <div class="r">
+    <a class="ic" data-c="telegram" href="#" aria-label="Telegram"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.4 13.1 1.6 11.6c-1-.3-1-1 .2-1.5l18.6-7.2c.9-.3 1.6.2 1.5 1.4Z"/></svg></a>
+    <a class="ic" data-c="instagram" href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+    <a class="ic" data-c="youtube" href="#" aria-label="YouTube"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></svg></a>
+    <a class="ic" data-c="facebook" href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6.2c0-.8.2-1.3 1.4-1.3H17V1.2C16.7 1.1 15.6 1 14.4 1 11.8 1 10 2.6 10 5.5V8H7v4h3v11h4V12h3l.5-4H14Z"/></svg></a>
+    <span class="sep"></span>
+    <button class="mode" id="mode"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"></svg><span></span></button>
+    <button class="lang" data-lang="uz" aria-pressed="true">UZ</button><button class="lang" data-lang="ru" aria-pressed="false">РУ</button><button class="lang" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</div></div>
+<header class="head"><div class="in">
+  <a class="logo" href="#bosh">
+    <img src="img/logo.png" width="60" height="60" alt="Baxshichilik va xalq ijodi ijodiy birlashmasi logotipi" style="display:block;border-radius:50%">
+    <span><b data-t="brand">Baxshichilik Markazi</b><small data-t="country">O‘zbekiston Respublikasi</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Menu">
+    <a href="#bosh" data-t="n_home">Bosh sahifa</a><a href="#markaz" data-t="n_about">Markaz haqida</a><a href="#maktablar" data-t="n_schools">Maktablar</a><a href="#termalar" data-t="n_archive">Termalar</a><a href="#tadbirlar" data-t="n_events">Tadbirlar</a><a href="#talim" data-t="n_edu">Ta’lim</a><a href="#aloqa" data-t="n_contact">Aloqa</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{position:relative;height:calc(100svh - 128px);min-height:480px;max-height:900px;overflow:hidden;background:#1E120A}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;transition:opacity .6s ease}
+.down{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:rgba(20,12,6,.6);color:#FFF6E4;font-size:13px;font-weight:600}
+.down svg{animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+</style>
+
+<style>
+.door{position:absolute;z-index:2;border:0;border-radius:10px 10px 4px 4px;background:transparent;cursor:pointer;box-shadow:inset 0 0 0 2px rgba(242,205,134,0);transition:box-shadow .3s,background-color .3s}
+.door span{position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%);white-space:nowrap;padding:6px 12px;border-radius:999px;background:rgba(20,12,6,.75);color:#FFF6E4;font-size:13px;font-weight:700;opacity:0;transition:opacity .25s;pointer-events:none}
+.door:hover,.door:focus-visible{box-shadow:inset 0 0 0 2px #F2CD86,0 0 40px rgba(242,205,134,.55);background:rgba(242,205,134,.12)}
+.door:hover span,.door:focus-visible span{opacity:1}
+.door::after{content:"";position:absolute;inset:-6px;border-radius:14px;border:2px solid rgba(242,205,134,.75);animation:pulse 2.2s ease-out infinite;pointer-events:none}
+@keyframes pulse{0%{opacity:.9;transform:scale(.96)}100%{opacity:0;transform:scale(1.12)}}
+.dhint{position:absolute;left:20px;top:18px;margin:0;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(20,12,6,.6);color:#FFF6E4;font-size:13px;font-weight:600}
+.inside{position:fixed;inset:0;z-index:70;background:#120c08;overflow:hidden;opacity:0;transition:opacity .5s ease}
+.inside.on{opacity:1}
+.inside[hidden]{display:none}
+#pano{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+#pano.grab{cursor:grabbing}
+#spots{position:absolute;inset:0;pointer-events:none}
+.spot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;padding:0;background:transparent;pointer-events:auto;cursor:pointer}
+.spot i{position:absolute;inset:11px;border-radius:50%;background:#F2CD86;box-shadow:0 0 0 4px rgba(242,205,134,.35),0 2px 10px rgba(0,0,0,.5)}
+.spot i::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(242,205,134,.8);animation:pulse 2s ease-out infinite}
+.spot.exit i{background:#fff}
+.spot b{position:absolute;left:50%;top:44px;transform:translateX(-50%);white-space:nowrap;padding:5px 10px;border-radius:6px;background:rgba(20,12,6,.8);color:#FFF6E4;font-size:13px;font-weight:700;opacity:0;transition:opacity .2s;pointer-events:none}
+.spot:hover b,.spot:focus-visible b{opacity:1}
+.inside.focus .spot{opacity:0;pointer-events:none}
+.ihint{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);padding:9px 16px;border-radius:999px;background:rgba(20,12,6,.7);color:#FFF6E4;font-size:13px;font-weight:600;max-width:calc(100% - 32px);text-align:center;transition:opacity .3s}
+.inside.focus .ihint{opacity:0}
+.card{position:absolute;right:24px;top:50%;width:min(380px,calc(100% - 48px));transform:translate(30px,-50%);opacity:0;pointer-events:none;background:rgba(255,251,244,.97);color:#1A1A1A;border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);transition:opacity .4s,transform .4s}
+.inside.focus .card{opacity:1;transform:translate(0,-50%);pointer-events:auto}
+.card .vis{position:relative;height:250px;background:radial-gradient(circle at 50% 40%,#fff 0,#efe6d6 70%)}
+.card canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.card .txt{padding:18px 20px 22px}
+.card em{font-style:normal;font-size:12px;font-weight:700;color:#A23B22}
+.card h3{margin:4px 0 8px;font:500 26px/1.15 Lora,serif}
+.card p{margin:0;color:#5B5650;font-size:15px;line-height:1.6}
+.card small{display:block;margin-top:12px;font-size:12px;color:#8a837a}
+@media(max-width:700px){.card{top:auto;bottom:16px;right:16px;transform:translate(0,30px)}.inside.focus .card{transform:none}.card .vis{height:170px}}
+</style>
+<section class="hero" id="bosh" aria-label="Baxshichilik Markazi">
+  <img id="dayImg" src="img/day.webp" alt="">
+  <img id="nightImg" src="img/night.webp" alt="" style="opacity:0">
+  <button class="door" id="door"><span data-t="doorLbl">O‘tov ichiga kirish</span></button>
+  <p class="dhint" id="dhint"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11V5a2 2 0 0 1 4 0v6m0-2a2 2 0 0 1 4 0v3a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-3l-2-4a1.6 1.6 0 0 1 2.7-1.6L9 15"/></svg><span data-t="doorHint">O‘tov eshigini bosing — ichkarida muzey</span></p>
+  <a class="down" href="#markaz"><span data-t="scroll">Pastga — bo‘limlar</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+</section>
+
+<style>
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.sec{padding:88px 0 24px}
+.sec + .sec{border-top:1px solid var(--line)}
+.orn{height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='16'%3E%3Cpath d='M0 8h48' stroke='%23C9A24B' stroke-width='1'/%3E%3Cpath d='M24 1l7 7-7 7-7-7z' fill='%23A23B22'/%3E%3Cpath d='M24 5l3 3-3 3-3-3z' fill='%23F2CD86'/%3E%3Ccircle cx='4' cy='8' r='2' fill='%23C9A24B'/%3E%3Ccircle cx='44' cy='8' r='2' fill='%23C9A24B'/%3E%3C/svg%3E") repeat-x center}
+.shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.shead h2{margin:0;font:500 clamp(32px,4vw,46px)/1.1 Lora,serif}
+.shead p{margin:0;max-width:520px;color:var(--mute);font-size:17px}
+.kick{display:block;font-size:14px;font-weight:700;color:var(--accent);margin-bottom:8px}
+h3.h{display:flex;align-items:center;gap:16px;margin:56px 0 20px;font:500 28px/1.2 Lora,serif}
+h3.h .o{flex:1;height:16px}
+.lead{font-size:20px;line-height:1.75;max-width:820px;margin:0}
+.lead::first-letter{font:500 64px/.9 Lora,serif;float:left;margin:6px 10px 0 0;color:var(--accent)}
+.stat{margin:48px calc(50% - 50vw) 0;width:100vw;background:var(--deep);color:#F3EDE2}
+.facts{max-width:1240px;margin:0 auto;padding:44px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}
+.facts div{border-top:3px solid var(--gold2);padding-top:12px}
+.facts strong{display:block;font:500 46px/1 Lora,serif;color:#F2CD86}
+.facts span{font-size:15px;color:#C9C2B4}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.box{border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--bg);transition:transform .25s,box-shadow .25s}
+.box:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(40,25,10,.1)}
+.box .icn{width:48px;height:48px;border-radius:12px;background:rgba(162,59,34,.1);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.box b{display:block;font-size:17px;margin-bottom:6px}
+.box p{margin:0;color:var(--mute);font-size:15px;line-height:1.6}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+</style>
+<main>
+<section class="sec" id="markaz"><div class="wrap">
+  <div class="shead"><div><h2 data-t="about_h">Markaz haqida</h2></div><p data-t="about_sub"></p></div>
+  <p class="lead" data-t="about_lead"></p>
+  <div class="stat"><div class="facts">
+    <div><strong>2019</strong><span data-t="f1"></span></div>
+    <div><strong>2021</strong><span data-t="f2"></span></div>
+    <div><strong data-t="f3n">4</strong><span data-t="f3"></span></div>
+    <div><strong data-t="f4n"></strong><span data-t="f4"></span></div>
+  </div></div>
+  <h3 class="h"><span data-t="dir_h">Asosiy yo‘nalishlar</span><span class="o orn"></span></h3>
+  <div class="grid" id="dirs"></div>
+</div></section>
+
+<style>
+.school{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px;align-items:center;padding:36px 0;border-bottom:1px solid var(--line)}
+.school:last-child{border-bottom:0}
+.school:nth-child(even) img{order:2}
+.school img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;display:block;box-shadow:0 18px 40px rgba(30,20,10,.18)}
+.school em{font-style:normal;font-size:13px;font-weight:700;color:var(--accent)}
+.school h4{margin:4px 0 10px;font:500 30px/1.15 Lora,serif}
+.school p{margin:0 0 12px;color:var(--mute);line-height:1.65}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;padding:5px 10px;border-radius:999px;background:var(--bar);border:1px solid var(--line)}
+@media(max-width:760px){.school{grid-template-columns:1fr;gap:18px}.school:nth-child(even) img{order:0}}
+</style>
+<section class="sec" id="maktablar"><div class="wrap">
+  <div class="shead"><div><h2 data-t="sch_h">Baxshichilik maktablari</h2></div><p data-t="sch_sub"></p></div>
+  <div id="schools"></div>
+</div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.tools input{flex:1 1 260px;min-height:48px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.pill{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:14px;font-weight:600}
+.pill[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tracks{border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(30,20,10,.06)}
+.trk{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:14px 18px;border-top:1px solid var(--line)}
+.trk:first-child{border-top:0}
+.trk:hover{background:var(--bar)}
+.trk .play{width:44px;height:44px;border-radius:50%;border:1px solid var(--accent);background:transparent;color:var(--accent);display:flex;align-items:center;justify-content:center;flex:none}
+.trk .play[aria-pressed=true]{background:var(--accent);color:#fff}
+.trk .m{flex:1 1 240px}.trk .m b{display:block;font:500 19px/1.3 Lora,serif}.trk .m span{font-size:14px;color:var(--mute)}
+.wave{display:flex;align-items:center;gap:3px;height:26px;flex:0 1 120px}
+.wave i{display:block;width:3px;border-radius:2px;background:var(--line)}
+.trk.on .wave i{background:var(--accent);animation:wv 1s ease-in-out infinite alternate}
+.trk.on .wave i:nth-child(2n){animation-delay:.3s}.trk.on .wave i:nth-child(3n){animation-delay:.6s}
+@keyframes wv{from{transform:scaleY(.4)}to{transform:scaleY(1)}}
+.tag{font-size:12px;font-weight:700;padding:4px 10px;border-radius:4px;background:var(--bar);color:var(--mute)}
+.player{width:100%;margin-top:6px}
+.player video{width:100%;max-height:360px;border-radius:8px;background:#000}
+.empty{padding:28px;text-align:center;color:var(--mute)}
+</style>
+<section class="sec" id="termalar"><div class="wrap">
+  <div class="shead"><div><h2 data-t="arc_h">Termalar va dostonlar arxivi</h2></div><p data-t="arc_sub"></p></div>
+  <div class="tools"><input id="q" type="search"><span id="cats" style="display:flex;flex-wrap:wrap;gap:8px"></span></div>
+  <div class="tracks" id="tracks"></div>
+  <p class="note" id="arcNote"></p>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 18px 44px rgba(30,20,10,.12)}
+.feat img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
+.feat .c{padding:28px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.feat em{font-style:normal;font-size:13px;font-weight:700;color:var(--accent)}
+.feat h4{margin:0;font:500 30px/1.15 Lora,serif}
+.feat p{margin:0;color:var(--mute);line-height:1.65}
+@media(max-width:760px){.feat{grid-template-columns:1fr}}
+.line{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.line div{position:relative;padding:18px 18px 18px 0;border-top:2px solid var(--line)}
+.line div::before{content:"";position:absolute;left:0;top:-7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.line strong{display:block;margin-top:8px;font:500 26px/1 Lora,serif}
+.line span{font-size:14px;color:var(--mute)}
+.evs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.ev{display:flex;gap:16px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.ev .d{flex:none;width:68px;height:72px;border-radius:8px;background:var(--bar);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ev .d strong{font:500 26px/1 Lora,serif;color:var(--accent)}.ev .d small{font-size:12px;color:var(--mute)}
+.ev b{display:block;font-size:16px}.ev span{font-size:14px;color:var(--mute)}
+</style>
+<section class="sec" id="tadbirlar"><div class="wrap">
+  <div class="shead"><div><h2 data-t="ev_h">Yangiliklar va tadbirlar</h2></div><p data-t="ev_sub"></p></div>
+  <div class="feat"><img src="img/fest.webp" alt="" id="festImg"><div class="c"><em data-t="fest_k"></em><h4 data-t="fest_h"></h4><p data-t="fest_p"></p></div></div>
+  <h3 class="h"><span data-t="hist_h">Festival tarixi</span><span class="o orn"></span></h3>
+  <div class="line" id="hist"></div>
+  <h3 class="h"><span data-t="soon_h">Yaqin kunlarda</span><span class="o orn"></span></h3>
+  <div class="evs" id="events"></div>
+</div></section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.split > img{width:100%;border-radius:12px;display:block;aspect-ratio:4/3;object-fit:cover}
+.steps{display:grid;gap:14px;margin-top:8px}
+.steps div{display:flex;gap:14px;align-items:flex-start}
+.steps b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font:600 16px Lora,serif}
+.steps p{margin:6px 0 0}
+form.f{display:grid;gap:14px;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:24px;background:var(--bg);box-shadow:0 18px 44px rgba(30,20,10,.1)}
+.f strong{font:500 24px/1.2 Lora,serif}
+.f label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{min-height:46px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.f textarea{min-height:110px;resize:vertical}
+.f button{min-height:50px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;font-size:16px}
+.f .ok{display:none;padding:14px;border-radius:8px;background:#E8F3E6;color:#1F4D1C;font-size:15px}
+.f.sent .ok{display:block}
+</style>
+<section class="sec" id="talim"><div class="wrap">
+  <div class="shead"><div><h2 data-t="edu_h">Ustozdan shogirdga</h2></div><p data-t="edu_sub"></p></div>
+  <div class="split">
+    <div>
+      <img src="img/ustoz.webp" alt="" id="eduImg" style="width:100%;border-radius:12px;display:block;aspect-ratio:16/10;object-fit:cover;margin-bottom:24px">
+      <div class="grid" id="courses" style="grid-template-columns:1fr"></div>
+      <h3 class="h"><span data-t="steps_h">Qabul qanday o‘tadi</span><span class="o orn"></span></h3>
+      <div class="steps" id="steps"></div>
+    </div>
+    <form class="f" id="applyForm" novalidate>
+      <strong data-t="apply_h">To‘garakka ariza</strong>
+      <label><span data-t="l_name">Ism va familiya</span><input id="a_name" name="name" required autocomplete="name"></label>
+      <label><span data-t="l_phone">Telefon</span><input id="a_phone" name="phone" type="tel" required autocomplete="tel" placeholder="+998"></label>
+      <label><span data-t="l_age">Yoshi</span><input id="a_age" name="age" type="number" min="7" max="80"></label>
+      <label><span data-t="l_dir">Yo‘nalish</span><select id="a_dir" name="dir"></select></label>
+      <button type="submit" data-t="b_apply">Ariza yuborish</button>
+      <div class="ok" role="status" data-t="sent_note"></div>
+    </form>
+  </div>
+</div></section>
+
+<section class="sec" id="aloqa"><div class="wrap">
+  <div class="shead"><div><h2 data-t="ct_h">Aloqa</h2></div><p data-t="ct_sub"></p></div>
+  <div class="split">
+    <div style="display:grid;gap:14px">
+      <div class="box"><b data-t="addr_h">Manzil</b><p><span data-c="address"></span><br><span data-c="hours"></span></p></div>
+      <div class="box"><b data-t="phone_h">Telefon va email</b><p><span data-c="phone"></span><br><span data-c="email"></span></p></div>
+      <div class="box"><b data-t="soc_h">Ijtimoiy tarmoqlar</b><p style="display:flex;flex-wrap:wrap;gap:6px 14px"><a data-c="telegram" href="#" style="color:var(--accent);font-weight:600">Telegram</a><a data-c="instagram" href="#" style="color:var(--accent);font-weight:600">Instagram</a><a data-c="youtube" href="#" style="color:var(--accent);font-weight:600">YouTube</a><a data-c="facebook" href="#" style="color:var(--accent);font-weight:600">Facebook</a></p></div>
+    </div>
+    <form class="f" id="contactForm" novalidate>
+      <strong data-t="msg_h">Xabar yozing</strong>
+      <label><span data-t="l_yname">Ismingiz</span><input id="c_name" name="name" required autocomplete="name"></label>
+      <label><span data-t="l_contact">Email yoki telefon</span><input id="c_contact" name="contact" required></label>
+      <label><span data-t="l_msg">Xabar</span><textarea id="c_msg" name="msg" required></textarea></label>
+      <button type="submit" data-t="b_send">Yuborish</button>
+      <div class="ok" role="status" data-t="sent_note"></div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<style>
+.foot{background:var(--deep);color:#C9C2B4;font-size:14px;margin-top:72px}
+.foot .orn{background-color:var(--bg)}
+.foot .in{max-width:1240px;margin:0 auto;padding:40px 24px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+.foot b{display:block;color:#F3EDE2;margin-bottom:8px}
+.foot a{display:block;padding:3px 0}.foot a:hover{color:#F2CD86}
+.foot .cp{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px}
+.adminBtn{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#F3EDE2;border-radius:6px;padding:6px 12px;font-size:13px;font-weight:600}
+</style>
+<footer class="foot" id="foot">
+  <div class="orn" aria-hidden="true"></div>
+  <div class="in">
+    <div><img src="img/logo.png" width="72" height="72" alt="" style="display:block;border-radius:50%;margin-bottom:12px"><b style="font:600 18px Lora,serif" data-t="brand">Baxshichilik Markazi</b><span data-t="foot_about"></span></div>
+    <div><b data-t="foot_sec">Bo‘limlar</b><a href="#markaz" data-t="n_about"></a><a href="#maktablar" data-t="n_schools"></a><a href="#termalar" data-t="n_archive"></a><a href="#tadbirlar" data-t="n_events"></a></div>
+    <div><b data-t="foot_join">Ishtirok etish</b><a href="#talim" data-t="n_edu"></a><a href="#aloqa" data-t="n_contact"></a></div>
+    <div><b data-t="n_contact">Aloqa</b><span data-c="phone"></span><br><span data-c="email"></span></div>
+    <div class="cp"><span>© 2026 <span data-t="brand"></span></span><span style="display:flex;gap:16px;align-items:center"><a href="#bosh" style="display:inline" data-t="totop">↑ Yuqoriga</a></span></div>
+  </div>
+</footer>
+
+<style>
+.adm{position:fixed;inset:0;z-index:60;background:rgba(10,12,24,.55);display:flex;justify-content:flex-end}
+.adm[hidden]{display:none}
+.adm .p{width:min(760px,100%);height:100%;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;box-shadow:-20px 0 50px rgba(0,0,0,.3)}
+.adm header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.adm header h2{margin:0;font:500 26px/1.2 Lora,serif}
+.adm .x{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:transparent;font-size:20px}
+.adm .tabs{display:flex;gap:6px;padding:12px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.adm .tabs[hidden]{display:none}
+.adm .tabs button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font-weight:600;font-size:14px}
+.adm .tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.adm .body{flex:1;overflow:auto;padding:20px 22px 40px}
+.adm .msg{padding:12px 14px;border-radius:8px;background:var(--bar);border:1px solid var(--line);font-size:14px;margin-bottom:16px}
+.adm .msg.err{background:#FBEAE6;border-color:#E9B7AA;color:#7A2414}
+.adm .row{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.adm .row .m{flex:1}.adm .row b{display:block}.adm .row span{font-size:13px;color:var(--mute)}
+.adm .sm{min-height:36px;padding:0 12px;border-radius:6px;border:1px solid var(--line);background:transparent;font-size:13px;font-weight:600}
+.adm .sm.del{color:#A23B22}
+.adm form{display:grid;gap:12px;margin-top:18px;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--bar)}
+.adm form h3{margin:0;font:500 20px/1.2 Lora,serif}
+.adm .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:600px){.adm .g3{grid-template-columns:1fr}}
+.adm label{display:grid;gap:5px;font-size:13px;font-weight:600}
+.adm input,.adm select{min-height:42px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px}
+.adm .act{display:flex;gap:10px;flex-wrap:wrap}
+.adm .act button{min-height:44px;padding:0 18px;border-radius:8px;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--bg)}
+.adm .act .pri{background:var(--accent);border-color:var(--accent);color:#fff}
+</style>
+<div class="adm" id="adm" hidden role="dialog" aria-modal="true" aria-labelledby="admTitle">
+  <div class="p">
+    <header><h2 id="admTitle" data-t="admin">Admin panel</h2><span style="display:flex;gap:8px"><button class="sm" id="adminOut" hidden data-t="l_out" style="min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent;font-weight:600">Chiqish</button><button class="x" id="adminClose" aria-label="Yopish">×</button></span></header>
+    <div class="tabs" role="tablist" id="admTabs"></div>
+    <div class="body" id="admBody"></div>
+  </div>
+</div>
+
+
+<div class="inside" id="inside" hidden role="dialog" aria-modal="true" aria-label="O‘tov-muzey">
+  <canvas id="pano"></canvas>
+  <div id="spots"></div>
+  <p class="ihint" id="ihint"></p>
+  <div class="card" id="card" aria-live="polite">
+    <div class="vis"><canvas id="cv"></canvas><canvas id="crop"></canvas></div>
+    <div class="txt"><em id="ctag"></em><h3 id="cname"></h3><p id="ctext"></p><small id="cmore"></small></div>
+  </div>
+</div>
+<script src="js/three.min.js"></script>
+<script src="js/baxshi3d.js"></script>
+<style>
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);padding:12px 18px;border-radius:8px;background:#1A1A1A;color:#fff;font-size:14px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;max-width:calc(100% - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const esc = (x) => String(x == null ? '' : x).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = (u) => (/^https:\/\//.test(u || '') ? u : '#');
+
+// ================= texts =================
+const T = {
+uz: {
+  l_setH: 'Parol o‘rnating', l_setP: 'Birinchi kirish. Login va parolni o‘zingiz belgilang — keyin admin panel faqat ular bilan ochiladi.', l_login: 'Login', l_pass: 'Parol (kamida 8 belgi)', l_pass2: 'Parolni takrorlang', l_setB: 'Saqlash va kirish', l_inH: 'Kirish', l_inB: 'Kirish', l_bad: 'Login yoki parol noto‘g‘ri', l_short: 'Parol kamida 8 belgidan iborat bo‘lsin', l_mismatch: 'Parollar bir xil emas', l_setOk: 'Parol o‘rnatildi', l_out: 'Chiqish', a_wait: 'Yuklanmoqda…',
+  n_home: 'Bosh sahifa', doorLbl: 'O‘tov ichiga kirish', doorHint: 'O‘tov eshigini bosing — ichkarida muzey',
+  ihint: 'Sichqonchani chetga olib boring — o‘tov aylanadi. Oltin nuqtani bosing — buyumni ko‘ring. Eshikni bosing — tashqariga chiqasiz.',
+  exitLbl: 'Eshik — tashqariga chiqish', moveAway: 'Sichqonchani siljiting — buyumdan uzoqlashasiz', museum: 'O‘tov-muzey', drag3d: 'Aylantirish uchun suring',
+  items: [['Cholg‘u', 'Do‘mbira', 'Ikki torli, pardasiz cholg‘u. Baxshi dostonni aynan do‘mbira jo‘rligida kuylaydi — Surxondaryo va Qashqadaryo baxshilarining asosiy cholg‘usi.'],['Cholg‘u', 'Doira', 'Yog‘och chambarakka teri tortilgan zarbli cholg‘u. Ichki tomonidagi halqachalar sadoga jarang qo‘shadi.'],['Ro‘zg‘or buyumi', 'O‘ymakor sandiq', 'Yong‘oq yog‘ochidan o‘yib bezatilgan sandiq. Unda kiyim, ko‘rpa va oilaviy qimmatbaho narsalar saqlangan.'],['Dasturxon', 'Choy dasturxoni', 'Pastak o‘ymakor xontaxta, paxta gulli choynak va piyolalar. Mehmon o‘tovga kirgach, avvalo choy bilan siylanadi.'],['Kiyim', 'Baxshi choponi', 'Zar bilan tikilgan baxmal chopon. To‘y va katta yig‘inlarda doston aytayotgan baxshi shunday chopon kiygan.'],['Ot anjomi', 'Ot egari', 'Charm va kumush bilan bezatilgan egar. Baxshi to‘ydan to‘yga otda yurgan, «Alpomish»da ham ot alohida o‘rin tutadi.'],['Cholg‘u', 'Dutor', 'Uzun dastali ikki torli cholg‘u. Xorazm va Qoraqalpog‘iston baxshilari dostonni ko‘pincha dutor jo‘rligida aytadi.']],
+  blind: 'Ko‘zi ojizlar uchun', brand: 'Baxshichilik Markazi', country: 'O‘zbekiston Respublikasi',
+  n_about: 'Markaz haqida', n_schools: 'Maktablar', n_archive: 'Termalar', n_events: 'Tadbirlar', n_edu: 'Ta’lim', n_contact: 'Aloqa',
+  night: 'Tun', day: 'Kun', toNight: 'Tungi rejimga o‘tish', toDay: 'Kunduzgi rejimga o‘tish', scroll: 'Pastga — bo‘limlar',
+  heroAltDay: 'Tog‘ etagidagi yashil yaylovda o‘tov oldida gilam ustida to‘rt baxshi do‘mbira, doira va qo‘biz chalib terma aytmoqda',
+  heroAltNight: 'Oydin tunda o‘tov oldida chiroq yonida to‘rt baxshi terma aytmoqda',
+  about_h: 'Markaz haqida', about_sub: 'Baxshichilik san’atini asrash, o‘rganish va yangi avlodga yetkazish uchun tashkil etilgan markaz.',
+  about_lead: 'Baxshichilik — xalq og‘zaki ijodining eng qadimiy turlaridan biri: baxshi do‘mbira yoki dutor jo‘rligida dostonlarni yoddan kuylaydi. Markaz ana shu an’anani jonli saqlash uchun ishlaydi — ekspeditsiyalar orqali dostonlarni yozib oladi, ijrochilarni qo‘llab-quvvatlaydi, yoshlarga ustoz-shogird usulida ta’lim beradi, festival va ko‘rik-tanlovlar o‘tkazadi.',
+  f1: 'Surxondaryoda birinchi Xalqaro baxshichilik san’ati festivali', f2: 'Baxshichilik UNESCO nomoddiy madaniy merosi ro‘yxatiga kiritildi',
+  f3n: '4 ta', f3: 'xalqaro festival: Surxondaryo, Qoraqalpog‘iston, Sirdaryo, Xiva', f4n: '2 yilda', f4: 'bir marta xalqaro festival o‘tkaziladi',
+  dir_h: 'Asosiy yo‘nalishlar',
+  dirs: [['Ekspeditsiyalar', 'Qishloqma-qishloq yurib, keksa baxshilardan dostonlar va termalarni yozib olish.'], ['Ilmiy arxiv', 'Audio, video yozuvlar va qo‘lyozmalarni raqamlashtirish, ilmiy tadqiqotlar.'], ['Ustoz-shogird ta’limi', 'Do‘mbira chalish, doston yodlash va termachilik bo‘yicha to‘garaklar.'], ['Festival va tanlovlar', 'Xalqaro festival, hududiy ko‘rik-tanlovlar va ilmiy-amaliy konferensiyalar.']],
+  sch_h: 'Baxshichilik maktablari', sch_sub: 'Har bir vohaning o‘z ovozi: ijro uslubi, cholg‘usi va repertuari bilan farqlanadigan mahalliy maktablar.',
+  schools: [
+    ['Surxondaryo · Qashqadaryo', 'Sherobod maktabi', 'Bo‘g‘iq, ichki ovozda kuylash an’anasi bilan mashhur. Repertuarining asosini qahramonlik dostonlari tashkil etadi.', ['do‘mbira', '«Alpomish»', 'qahramonlik dostonlari'], 'Tog‘ etagida o‘tov yonida telpakli baxshi do‘mbira chalmoqda'],
+    ['Samarqand · Jizzax', 'Qo‘rg‘on va Bulung‘ur maktablari', 'Lirik va romanik dostonlarga boy, keng repertuarli maktablar. «Alpomish»ning mashhur varianti Bulung‘ur maktabi vakili Fozil Yo‘ldosh o‘g‘lidan yozib olingan.', ['do‘mbira', '«Ravshan»', '«Kuntug‘mish»'], 'Bug‘doyzor chetida baxshi terma aytmoqda'],
+    ['Xorazm', 'Xorazm dostonchiligi', 'Ochiq ovozda, ansambl jo‘rligida ijro etiladi. «Go‘ro‘g‘li» turkumidagi dostonlar ayniqsa sevib kuylanadi.', ['dutor', 'tor', 'g‘ijjak', '«Go‘ro‘g‘li»'], 'Xiva qal’asi oldida chopon kiygan baxshi dutor chalmoqda'],
+    ['Qoraqalpog‘iston', 'Jirovlik an’anasi', 'Qadimiy epik an’ana: jirovlar dostonni qo‘biz jo‘rligida, chuqur ovozda aytadi. «Qirq qiz» kabi dostonlar shu an’anada saqlangan.', ['qo‘biz', 'dutor', '«Qirq qiz»'], 'Dashtda o‘tov oldida keksa jirov qo‘biz chalmoqda']],
+  arc_h: 'Termalar va dostonlar arxivi', arc_sub: 'Doston, terma va yozuvlarni nomi, maktabi yoki turi bo‘yicha qidiring.',
+  q: 'Doston, baxshi yoki maktab nomi', cats: { all: 'Barchasi', hero: 'Qahramonlik', love: 'Ishqiy-romanik', terma: 'Terma', video: 'Video' }, kinds: { audio: 'Audio', video: 'Video' },
+  listen: 'Tinglash', nothing: 'Hech narsa topilmadi. Boshqa so‘z bilan qidirib ko‘ring.', nofile: 'yozuv fayli hali arxivga qo‘shilmagan',
+  arcNote: 'Yozuv fayllarini admin panel orqali qo‘shish mumkin.',
+  ev_h: 'Yangiliklar va tadbirlar', ev_sub: 'Festivallar, ko‘rik-tanlovlar, ochiq darslar va ilmiy anjumanlar.',
+  fest_k: 'Festival · Xiva, 26–28 aprel 2025', fest_h: 'IV Xalqaro baxshichilik san’ati festivali', fest_p: 'UNESCO va ICESCO homiyligida o‘tgan festivalda 40 dan ortiq davlatdan 200 ga yaqin vakil ishtirok etdi. Festival doirasida xalqaro ilmiy-amaliy anjuman ham bo‘lib o‘tdi.',
+  festAlt: 'Bayroqli o‘tovlar orasida gilam to‘shalgan sahnada baxshilar, atrofda tomoshabinlar',
+  hist_h: 'Festival tarixi', hist: [['2019', 'I festival · Surxondaryo'], ['2021', 'II festival · Qoraqalpog‘iston'], ['2023', 'III festival · Guliston, Sirdaryo'], ['2025', 'IV festival · Xiva']],
+  soon_h: 'Yaqin kunlarda', noEvents: 'Hozircha rejalashtirilgan tadbirlar yo‘q.',
+  months: ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'],
+  edu_h: 'Ustozdan shogirdga', edu_sub: 'Baxshichilik an’anaviy ustoz-shogird usulida o‘rgatiladi.', eduAlt: 'Ustoz baxshi shogird bolaga do‘mbira chalishni o‘rgatmoqda',
+  courses: [['Do‘mbira chalish', 'Cholg‘uni sozlash, asosiy kuylar va doston jo‘rligi.'], ['Doston yodlash', '«Alpomish», «Go‘ro‘g‘li» va boshqa dostonlardan parchalar, ichki ovozda ijro.'], ['Termachilik', 'Terma aytish, badiha va so‘z san’ati.']],
+  steps_h: 'Qabul qanday o‘tadi', steps: ['Ariza qoldirasiz — biz siz bilan bog‘lanamiz.', 'Ustoz baxshi bilan tanishuv suhbati va ovoz sinovi.', 'Guruhga qabul va mashg‘ulotlar jadvali.'],
+  apply_h: 'To‘garakka ariza', l_name: 'Ism va familiya', l_phone: 'Telefon', l_age: 'Yoshi', l_dir: 'Yo‘nalish', b_apply: 'Ariza yuborish',
+  sent_note: 'Rahmat! Bu namuna sahifa: xabar hozircha hech qayerga yuborilmaydi.', fill: 'Iltimos, maydonni to‘ldiring',
+  ct_h: 'Aloqa', ct_sub: 'Savol, taklif yoki hamkorlik uchun biz bilan bog‘laning.', addr_h: 'Manzil', phone_h: 'Telefon va email', soc_h: 'Ijtimoiy tarmoqlar',
+  msg_h: 'Xabar yozing', l_yname: 'Ismingiz', l_contact: 'Email yoki telefon', l_msg: 'Xabar', b_send: 'Yuborish',
+  foot_about: 'Baxshichilik san’atini asrash va rivojlantirish markazi', foot_sec: 'Bo‘limlar', foot_join: 'Ishtirok etish', admin: 'Admin panel', totop: '↑ Yuqoriga',
+  // admin
+  a_events: 'Tadbirlar', a_tracks: 'Arxiv', a_contact: 'Aloqa ma’lumotlari', a_add: 'Yangi qo‘shish', a_edit: 'Tahrirlash', a_del: 'O‘chirish', a_save: 'Saqlash', a_cancel: 'Bekor qilish',
+  a_date: 'Sana', a_title: 'Nomi', a_place: 'Joyi', a_who: 'Ijrochi / maktab', a_cat: 'Toifa', a_kind: 'Turi', a_file: 'Video fayl (ixtiyoriy)', a_hasfile: 'fayl bor',
+  a_address: 'Manzil', a_hours: 'Ish vaqti', a_phone: 'Telefon', a_email: 'Email', a_links: 'Ijtimoiy tarmoq havolalari (https://…)',
+  a_noDb: 'Admin panel ishlashi uchun claude.ai’ga kirgan bo‘lishingiz kerak. Hozir sayt namunaviy ma’lumotlarni ko‘rsatyapti.',
+  a_hint: 'O‘zgarishlar darhol saytda ko‘rinadi. Faqat sayt egasi va muharrirlar saqlay oladi.', a_saved: 'Saqlandi', a_deleted: 'O‘chirildi', a_denied: 'Saqlab bo‘lmadi: bu amal uchun huquqingiz yo‘q yoki aloqa uzildi.',
+  a_confirm: 'Rostdan ham o‘chirilsinmi?', a_uploading: 'Fayl yuklanmoqda…', a_noUpload: 'Fayl yuklash faqat muharrirlarga ochiq.', a_empty: 'Hali hech narsa yo‘q.', a_req: 'O‘zbekcha nom kerak'
+},
+ru: {
+  l_setH: 'Задайте пароль', l_setP: 'Первый вход. Задайте логин и пароль — потом админ-панель будет открываться только с ними.', l_login: 'Логин', l_pass: 'Пароль (не меньше 8 символов)', l_pass2: 'Повторите пароль', l_setB: 'Сохранить и войти', l_inH: 'Вход', l_inB: 'Войти', l_bad: 'Неверный логин или пароль', l_short: 'Пароль должен быть не короче 8 символов', l_mismatch: 'Пароли не совпадают', l_setOk: 'Пароль задан', l_out: 'Выйти', a_wait: 'Загрузка…',
+  n_home: 'Главная', doorLbl: 'Войти в юрту', doorHint: 'Нажмите на дверь юрты — внутри музей',
+  ihint: 'Подведите мышь к краю — юрта поворачивается. Нажмите на золотую точку — посмотрите предмет. Нажмите на дверь — выйдете наружу.',
+  exitLbl: 'Дверь — выйти наружу', moveAway: 'Сдвиньте мышь — отойдёте от предмета', museum: 'Юрта-музей', drag3d: 'Потяните, чтобы повернуть',
+  items: [['Инструмент', 'Домбра', 'Двухструнный безладовый инструмент. Под домбру бахши исполняет дастан — это главный инструмент сказителей Сурхандарьи и Кашкадарьи.'],['Инструмент', 'Дойра', 'Ударный инструмент: кожа, натянутая на деревянный обод. Кольца с внутренней стороны добавляют звону.'],['Предмет быта', 'Резной сундук', 'Сундук из ореха с резьбой. В нём хранили одежду, одеяла и семейные ценности.'],['Дастархан', 'Чайный дастархан', 'Низкий резной столик-хонтахта, чайник и пиалы с узором «пахта». Гостя в юрте прежде всего угощают чаем.'],['Одежда', 'Чапан бахши', 'Бархатный чапан с золотым шитьём. В таком чапане бахши пел дастаны на свадьбах и больших собраниях.'],['Конское снаряжение', 'Седло', 'Седло, украшенное кожей и серебром. Бахши ездил верхом со свадьбы на свадьбу, а в «Алпамыше» конь занимает особое место.'],['Инструмент', 'Дутар', 'Двухструнный инструмент с длинным грифом. Бахши Хорезма и Каракалпакстана часто поют дастан под дутар.']],
+  blind: 'Версия для слабовидящих', brand: 'Центр искусства бахши', country: 'Республика Узбекистан',
+  n_about: 'О центре', n_schools: 'Школы', n_archive: 'Терма', n_events: 'События', n_edu: 'Обучение', n_contact: 'Контакты',
+  night: 'Ночь', day: 'День', toNight: 'Включить ночной режим', toDay: 'Включить дневной режим', scroll: 'Вниз — разделы',
+  heroAltDay: 'На зелёном горном пастбище у юрты четыре бахши на ковре играют на домбре, дойре и кобызе и поют терма',
+  heroAltNight: 'Лунной ночью у юрты при свете фонаря четыре бахши поют терма',
+  about_h: 'О центре', about_sub: 'Центр создан, чтобы сохранять, изучать и передавать новому поколению искусство бахши.',
+  about_lead: 'Искусство бахши — один из древнейших видов устного народного творчества: сказитель наизусть исполняет дастаны под домбру или дутар. Центр работает, чтобы эта традиция оставалась живой: записывает дастаны в экспедициях, поддерживает исполнителей, обучает молодёжь по системе «устоз — шогирд», проводит фестивали и конкурсы.',
+  f1: 'первый Международный фестиваль искусства бахши в Сурхандарье', f2: 'искусство бахши внесено в список нематериального наследия ЮНЕСКО',
+  f3n: '4', f3: 'международных фестиваля: Сурхандарья, Каракалпакстан, Сырдарья, Хива', f4n: 'раз в 2 года', f4: 'проводится международный фестиваль',
+  dir_h: 'Основные направления',
+  dirs: [['Экспедиции', 'Поездки по сёлам и запись дастанов и терма от старших бахши.'], ['Научный архив', 'Оцифровка аудио, видео и рукописей, научные исследования.'], ['Обучение «устоз — шогирд»', 'Кружки игры на домбре, заучивания дастанов и исполнения терма.'], ['Фестивали и конкурсы', 'Международный фестиваль, региональные конкурсы и научные конференции.']],
+  sch_h: 'Школы искусства бахши', sch_sub: 'У каждого оазиса свой голос: местные школы различаются манерой исполнения, инструментами и репертуаром.',
+  schools: [
+    ['Сурхандарья · Кашкадарья', 'Шерабадская школа', 'Известна пением «внутренним», гортанным голосом. Основу репертуара составляют героические дастаны.', ['домбра', '«Алпамыш»', 'героические дастаны'], 'У юрты в предгорьях бахши в меховой шапке играет на домбре'],
+    ['Самарканд · Джизак', 'Кургонская и Булунгурская школы', 'Школы с широким репертуаром, богатым лирико-романическими дастанами. Известный вариант «Алпамыша» записан от Фазыла Юлдаша-оглы, представителя Булунгурской школы.', ['домбра', '«Равшан»', '«Кунтугмыш»'], 'Бахши поёт терма на краю пшеничного поля'],
+    ['Хорезм', 'Хорезмская традиция', 'Исполняется открытым голосом в сопровождении ансамбля. Особенно любимы дастаны цикла «Гороглы».', ['дутар', 'тар', 'гиджак', '«Гороглы»'], 'Бахши в чапане играет на дутаре у стен Хивы'],
+    ['Каракалпакстан', 'Традиция жырау', 'Древняя эпическая традиция: жырау исполняют дастан низким голосом под кобыз. В ней сохранились такие дастаны, как «Кырк кыз».', ['кобыз', 'дутар', '«Кырк кыз»'], 'Старый жырау играет на кобызе у юрты в степи']],
+  arc_h: 'Архив терма и дастанов', arc_sub: 'Ищите дастаны, терма и записи по названию, школе или виду.',
+  q: 'Дастан, исполнитель или школа', cats: { all: 'Все', hero: 'Героические', love: 'Лирико-романические', terma: 'Терма', video: 'Видео' }, kinds: { audio: 'Аудио', video: 'Видео' },
+  listen: 'Слушать', nothing: 'Ничего не найдено. Попробуйте другое слово.', nofile: 'файл записи ещё не добавлен в архив',
+  arcNote: 'Файлы записей добавляются через админ-панель.',
+  ev_h: 'Новости и события', ev_sub: 'Фестивали, конкурсы, открытые уроки и научные конференции.',
+  fest_k: 'Фестиваль · Хива, 26–28 апреля 2025', fest_h: 'IV Международный фестиваль искусства бахши', fest_p: 'В фестивале, прошедшем под эгидой ЮНЕСКО и ИСЕСКО, участвовали около 200 представителей из более чем 40 стран. В его рамках прошла и международная научно-практическая конференция.',
+  festAlt: 'Бахши на сцене с коврами среди юрт с флагами, вокруг зрители',
+  hist_h: 'История фестиваля', hist: [['2019', 'I фестиваль · Сурхандарья'], ['2021', 'II фестиваль · Каракалпакстан'], ['2023', 'III фестиваль · Гулистан, Сырдарья'], ['2025', 'IV фестиваль · Хива']],
+  soon_h: 'Ближайшие события', noEvents: 'Пока нет запланированных событий.',
+  months: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
+  edu_h: 'От мастера — ученику', edu_sub: 'Искусству бахши учат по традиционной системе «устоз — шогирд».', eduAlt: 'Мастер-бахши учит мальчика играть на домбре',
+  courses: [['Игра на домбре', 'Настройка инструмента, основные мелодии и аккомпанемент дастана.'], ['Заучивание дастанов', 'Отрывки из «Алпамыша», «Гороглы» и других дастанов, исполнение внутренним голосом.'], ['Терма', 'Исполнение терма, импровизация и искусство слова.']],
+  steps_h: 'Как проходит приём', steps: ['Вы оставляете заявку — мы связываемся с вами.', 'Знакомство с мастером-бахши и прослушивание.', 'Зачисление в группу и расписание занятий.'],
+  apply_h: 'Заявка в кружок', l_name: 'Имя и фамилия', l_phone: 'Телефон', l_age: 'Возраст', l_dir: 'Направление', b_apply: 'Отправить заявку',
+  sent_note: 'Спасибо! Это демонстрационная страница: сообщение пока никуда не отправляется.', fill: 'Пожалуйста, заполните поле',
+  ct_h: 'Контакты', ct_sub: 'Свяжитесь с нами по вопросам, предложениям или сотрудничеству.', addr_h: 'Адрес', phone_h: 'Телефон и email', soc_h: 'Социальные сети',
+  msg_h: 'Напишите нам', l_yname: 'Ваше имя', l_contact: 'Email или телефон', l_msg: 'Сообщение', b_send: 'Отправить',
+  foot_about: 'Центр сохранения и развития искусства бахши', foot_sec: 'Разделы', foot_join: 'Участие', admin: 'Админ-панель', totop: '↑ Наверх',
+  a_events: 'События', a_tracks: 'Архив', a_contact: 'Контакты', a_add: 'Добавить', a_edit: 'Изменить', a_del: 'Удалить', a_save: 'Сохранить', a_cancel: 'Отмена',
+  a_date: 'Дата', a_title: 'Название', a_place: 'Место', a_who: 'Исполнитель / школа', a_cat: 'Категория', a_kind: 'Тип', a_file: 'Видеофайл (необязательно)', a_hasfile: 'есть файл',
+  a_address: 'Адрес', a_hours: 'Часы работы', a_phone: 'Телефон', a_email: 'Email', a_links: 'Ссылки на соцсети (https://…)',
+  a_noDb: 'Чтобы пользоваться админ-панелью, войдите в claude.ai. Сейчас сайт показывает примерные данные.',
+  a_hint: 'Изменения сразу видны на сайте. Сохранять могут только владелец и редакторы.', a_saved: 'Сохранено', a_deleted: 'Удалено', a_denied: 'Не удалось сохранить: нет прав или нет связи.',
+  a_confirm: 'Удалить?', a_uploading: 'Загрузка файла…', a_noUpload: 'Загрузка файлов доступна только редакторам.', a_empty: 'Пока ничего нет.', a_req: 'Нужно название на узбекском'
+},
+en: {
+  l_setH: 'Set a password', l_setP: 'First sign-in. Choose a login and password — after this the admin panel opens only with them.', l_login: 'Login', l_pass: 'Password (at least 8 characters)', l_pass2: 'Repeat the password', l_setB: 'Save and sign in', l_inH: 'Sign in', l_inB: 'Sign in', l_bad: 'Wrong login or password', l_short: 'The password must be at least 8 characters', l_mismatch: 'The passwords do not match', l_setOk: 'Password set', l_out: 'Sign out', a_wait: 'Loading…',
+  n_home: 'Home', doorLbl: 'Enter the yurt', doorHint: 'Click the yurt door — the museum is inside',
+  ihint: 'Move the mouse to an edge to turn round. Click a gold dot to see an object. Click the door to go back outside.',
+  exitLbl: 'Door — go outside', moveAway: 'Move the mouse to step back', museum: 'Yurt museum', drag3d: 'Drag to turn',
+  items: [['Instrument', 'Dombra', 'A two-string fretless lute. The bakhshi sings the dastan to the dombra — the main instrument of Surkhandarya and Kashkadarya storytellers.'],['Instrument', 'Doira', 'A frame drum: skin stretched over a wooden hoop. Small rings inside add a jingle.'],['Household', 'Carved chest', 'A walnut chest with carving, used to keep clothes, quilts and family valuables.'],['Table', 'Tea spread', 'A low carved table with a cotton-pattern teapot and bowls. A guest in a yurt is first of all offered tea.'],['Clothing', 'Bakhshi’s chapan', 'A velvet robe with gold embroidery, worn by the bakhshi singing at weddings and great gatherings.'],['Horse gear', 'Saddle', 'A saddle decorated with leather and silver. The bakhshi rode from wedding to wedding, and the horse matters greatly in “Alpamysh”.'],['Instrument', 'Dutar', 'A long-necked two-string lute. Bakhshi of Khorezm and Karakalpakstan often sing to the dutar.']],
+  blind: 'Low-vision version', brand: 'Bakhshi Art Centre', country: 'Republic of Uzbekistan',
+  n_about: 'About', n_schools: 'Schools', n_archive: 'Terma', n_events: 'Events', n_edu: 'Learning', n_contact: 'Contact',
+  night: 'Night', day: 'Day', toNight: 'Switch to night mode', toDay: 'Switch to day mode', scroll: 'Scroll — sections',
+  heroAltDay: 'On a green mountain meadow by a yurt, four bakhshi on a carpet play the dombra, doira and kobyz and sing terma',
+  heroAltNight: 'On a moonlit night by a yurt, four bakhshi sing terma by lantern light',
+  about_h: 'About the Centre', about_sub: 'A centre founded to preserve, study and pass on the art of the bakhshi to a new generation.',
+  about_lead: 'Bakhshi art is one of the oldest forms of oral folk poetry: the storyteller sings epic dastans from memory to the dombra or dutar. The Centre works to keep this tradition alive — recording dastans on field expeditions, supporting performers, teaching young people in the master-and-apprentice way, and running festivals and competitions.',
+  f1: 'first International Festival of Bakhshi Art, in Surkhandarya', f2: 'Bakhshi art inscribed on UNESCO’s intangible heritage list',
+  f3n: '4', f3: 'international festivals: Surkhandarya, Karakalpakstan, Syrdarya, Khiva', f4n: 'every 2 years', f4: 'the international festival is held',
+  dir_h: 'What we do',
+  dirs: [['Expeditions', 'Travelling village to village to record dastans and terma from elder bakhshi.'], ['Research archive', 'Digitising audio, video and manuscripts; scholarly research.'], ['Master and apprentice', 'Classes in dombra playing, learning dastans and singing terma.'], ['Festivals and contests', 'The international festival, regional contests and research conferences.']],
+  sch_h: 'Schools of bakhshi art', sch_sub: 'Every oasis has its own voice: local schools differ in singing style, instruments and repertoire.',
+  schools: [
+    ['Surkhandarya · Kashkadarya', 'Sherabad school', 'Known for singing in a deep “inner” throat voice. Its repertoire is built on heroic dastans.', ['dombra', '“Alpamysh”', 'heroic dastans'], 'A bakhshi in a fleece hat plays the dombra by a yurt in the foothills'],
+    ['Samarkand · Jizzakh', 'Kurgan and Bulungur schools', 'Schools with a wide repertoire, rich in lyrical and romantic dastans. A well-known version of “Alpamysh” was recorded from Fozil Yuldash-ugli of the Bulungur school.', ['dombra', '“Ravshan”', '“Kuntugmish”'], 'A bakhshi sings terma at the edge of a wheat field'],
+    ['Khorezm', 'Khorezm tradition', 'Sung in an open voice with an ensemble. The dastans of the “Gorogly” cycle are especially loved.', ['dutar', 'tar', 'gijjak', '“Gorogly”'], 'A bakhshi in a chapan plays the dutar by the walls of Khiva'],
+    ['Karakalpakstan', 'Zhyrau tradition', 'An ancient epic tradition: the zhyrau sings in a low voice to the kobyz. Dastans such as “Kyrk kyz” survive in it.', ['kobyz', 'dutar', '“Kyrk kyz”'], 'An old zhyrau plays the kobyz by a yurt on the steppe']],
+  arc_h: 'Terma and dastan archive', arc_sub: 'Search dastans, terma and recordings by title, school or type.',
+  q: 'Dastan, performer or school', cats: { all: 'All', hero: 'Heroic', love: 'Lyrical-romantic', terma: 'Terma', video: 'Video' }, kinds: { audio: 'Audio', video: 'Video' },
+  listen: 'Listen', nothing: 'Nothing found. Try another word.', nofile: 'the recording has not been added to the archive yet',
+  arcNote: 'Recording files are added through the admin panel.',
+  ev_h: 'News and events', ev_sub: 'Festivals, contests, open lessons and research conferences.',
+  fest_k: 'Festival · Khiva, 26–28 April 2025', fest_h: '4th International Festival of Bakhshi Art', fest_p: 'Held under the patronage of UNESCO and ICESCO, the festival brought together about 200 participants from more than 40 countries, alongside an international research conference.',
+  festAlt: 'Bakhshi on a carpeted stage among yurts with flags, surrounded by an audience',
+  hist_h: 'Festival history', hist: [['2019', '1st festival · Surkhandarya'], ['2021', '2nd festival · Karakalpakstan'], ['2023', '3rd festival · Gulistan, Syrdarya'], ['2025', '4th festival · Khiva']],
+  soon_h: 'Coming up', noEvents: 'No events are planned yet.',
+  months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  edu_h: 'From master to apprentice', edu_sub: 'Bakhshi art is taught the traditional master-and-apprentice way.', eduAlt: 'A master bakhshi teaches a boy to play the dombra',
+  courses: [['Dombra playing', 'Tuning the instrument, core melodies and accompanying a dastan.'], ['Learning dastans', 'Passages from “Alpamysh”, “Gorogly” and other dastans, sung in the inner voice.'], ['Terma singing', 'Singing terma, improvisation and the art of the word.']],
+  steps_h: 'How admission works', steps: ['You send an application — we get in touch.', 'A meeting with a master bakhshi and a voice test.', 'Joining a group and the class schedule.'],
+  apply_h: 'Apply for a class', l_name: 'Full name', l_phone: 'Phone', l_age: 'Age', l_dir: 'Course', b_apply: 'Send application',
+  sent_note: 'Thank you! This is a demo page: messages are not sent anywhere yet.', fill: 'Please fill in this field',
+  ct_h: 'Contact', ct_sub: 'Get in touch with questions, ideas or partnership offers.', addr_h: 'Address', phone_h: 'Phone and email', soc_h: 'Social media',
+  msg_h: 'Write to us', l_yname: 'Your name', l_contact: 'Email or phone', l_msg: 'Message', b_send: 'Send',
+  foot_about: 'Centre for preserving and developing bakhshi art', foot_sec: 'Sections', foot_join: 'Take part', admin: 'Admin panel', totop: '↑ Back to top',
+  a_events: 'Events', a_tracks: 'Archive', a_contact: 'Contact details', a_add: 'Add new', a_edit: 'Edit', a_del: 'Delete', a_save: 'Save', a_cancel: 'Cancel',
+  a_date: 'Date', a_title: 'Title', a_place: 'Place', a_who: 'Performer / school', a_cat: 'Category', a_kind: 'Type', a_file: 'Video file (optional)', a_hasfile: 'has file',
+  a_address: 'Address', a_hours: 'Opening hours', a_phone: 'Phone', a_email: 'Email', a_links: 'Social media links (https://…)',
+  a_noDb: 'Sign in to claude.ai to use the admin panel. The site is showing sample data for now.',
+  a_hint: 'Changes show on the site straight away. Only the site owner and editors can save.', a_saved: 'Saved', a_deleted: 'Deleted', a_denied: 'Could not save: you may not have permission, or the connection dropped.',
+  a_confirm: 'Delete this?', a_uploading: 'Uploading file…', a_noUpload: 'Only editors can upload files.', a_empty: 'Nothing here yet.', a_req: 'An Uzbek title is required'
+}};
+
+// ================= sample data (used until the database has its own) =================
+const L3 = (uz, ru, en) => ({ uz, ru, en });
+const DEF = {
+  events: [
+    { id: 'e1', date: '2027-01-15', title: L3('Yosh baxshilar ko‘rik-tanlovi', 'Конкурс молодых бахши', 'Young bakhshi contest'), place: L3('Markaz konsert zali', 'Концертный зал центра', 'Centre concert hall') },
+    { id: 'e2', date: '2027-01-29', title: L3('«Alpomish» dostoni bo‘yicha ilmiy seminar', 'Научный семинар по дастану «Алпамыш»', 'Research seminar on “Alpamysh”'), place: L3('Konferensiya zali', 'Конференц-зал', 'Conference hall') },
+    { id: 'e3', date: '2027-02-12', title: L3('Ustoz baxshi bilan ochiq dars', 'Открытый урок с мастером-бахши', 'Open lesson with a master bakhshi'), place: L3('Ta’lim bo‘limi', 'Учебный отдел', 'Learning department') },
+    { id: 'e4', date: '2027-03-21', title: L3('Navro‘z: o‘tov oldida doston kechasi', 'Навруз: вечер дастанов у юрты', 'Navruz: a dastan evening by the yurt'), place: L3('Markaz hovlisi', 'Двор центра', 'Centre courtyard') }
+  ],
+  tracks: [
+    { id: 't1', title: L3('«Alpomish» — 1-qism', '«Алпамыш» — часть 1', '“Alpamysh” — part 1'), who: L3('Fozil Yo‘ldosh o‘g‘li varianti · Bulung‘ur maktabi', 'вариант Фазыла Юлдаша-оглы · Булунгурская школа', 'Fozil Yuldash-ugli version · Bulungur school'), cat: 'hero', kind: 'audio' },
+    { id: 't2', title: L3('«Alpomish» — 2-qism', '«Алпамыш» — часть 2', '“Alpamysh” — part 2'), who: L3('Sherobod maktabi', 'Шерабадская школа', 'Sherabad school'), cat: 'hero', kind: 'audio' },
+    { id: 't3', title: L3('«Go‘ro‘g‘lining tug‘ilishi»', '«Рождение Гороглы»', '“The Birth of Gorogly”'), who: L3('Xorazm dostonchilik an’anasi', 'Хорезмская традиция', 'Khorezm tradition'), cat: 'hero', kind: 'video' },
+    { id: 't4', title: L3('«Ravshan»', '«Равшан»', '“Ravshan”'), who: L3('Qo‘rg‘on maktabi', 'Кургонская школа', 'Kurgan school'), cat: 'hero', kind: 'audio' },
+    { id: 't5', title: L3('«Kuntug‘mish»', '«Кунтугмыш»', '“Kuntugmish”'), who: L3('Qo‘rg‘on maktabi', 'Кургонская школа', 'Kurgan school'), cat: 'love', kind: 'audio' },
+    { id: 't6', title: L3('«Qirq qiz»', '«Кырк кыз»', '“Kyrk kyz”'), who: L3('Qoraqalpoq jirovlik an’anasi', 'Каракалпакская традиция жырау', 'Karakalpak zhyrau tradition'), cat: 'hero', kind: 'audio' },
+    { id: 't7', title: L3('Terma «Do‘mbiram»', 'Терма «Моя домбра»', 'Terma “My dombra”'), who: L3('Sherobod maktabi', 'Шерабадская школа', 'Sherabad school'), cat: 'terma', kind: 'video' },
+    { id: 't8', title: L3('Terma «Baxshi bo‘lsang»', 'Терма «Если ты бахши»', 'Terma “If you are a bakhshi”'), who: L3('Surxondaryo baxshilari', 'Бахши Сурхандарьи', 'Surkhandarya bakhshi'), cat: 'terma', kind: 'audio' }
+  ],
+  contact: { address: L3('Toshkent shahri, ko‘cha nomi, 1-uy', 'г. Ташкент, улица, дом 1', '1 Street name, Tashkent'), hours: L3('Du–Ju, 09:00–18:00', 'Пн–Пт, 09:00–18:00', 'Mon–Fri, 09:00–18:00'), phone: '+998 71 000-00-00', email: 'info@baxshichilik.uz', telegram: '', instagram: '', youtube: '', facebook: '' }
+};
+let DATA = { events: DEF.events, tracks: DEF.tracks, contact: DEF.contact };
+
+// ================= state =================
+let lang = 'uz', mode = 'day', cat = 'all', playing = '';
+try { lang = localStorage.getItem('bx-lang') || 'uz'; mode = localStorage.getItem('bx-mode') || 'day'; } catch (e) {}
+if (!T[lang]) lang = 'uz';
+const t = (k) => T[lang][k] ?? T.uz[k] ?? '';
+const tr = (o) => (o && typeof o === 'object' ? (o[lang] || o.uz || '') : (o || ''));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+
+// ================= render =================
+const ICONS = ['<path d="M3 20l6-14 4 8 3-5 5 11z"/>', '<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M10 13h4"/>', '<circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M14 20c0-3 1.5-5 3-5s3 2 3 5"/>', '<path d="M12 3l2.6 5.5 6 .8-4.4 4.2 1 6L12 16.6 6.8 19.5l1-6L3.4 9.3l6-.8z"/>'];
+const SCHOOL_IMG = ['surx', 'samq', 'xor', 'qq'];
+function renderStatic() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-t]').forEach((el) => { const v = t(el.dataset.t); if (typeof v === 'string' && v) el.textContent = v; });
+  document.querySelectorAll('.lang').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  $('dayImg').alt = t('heroAltDay'); $('nightImg').alt = t('heroAltNight'); $('festImg').alt = t('festAlt'); $('eduImg').alt = t('eduAlt');
+  $('q').placeholder = t('q'); $('q').setAttribute('aria-label', t('q')); $('arcNote').textContent = t('arcNote');
+  $('dirs').innerHTML = t('dirs').map((d, i) => `<div class="box"><span class="icn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">${ICONS[i]}</svg></span><b>${esc(d[0])}</b><p>${esc(d[1])}</p></div>`).join('');
+  $('schools').innerHTML = t('schools').map((s, i) => `<div class="school"><img src="img/${SCHOOL_IMG[i]}.webp" alt="${esc(s[4])}"><div><em>${esc(s[0])}</em><h4>${esc(s[1])}</h4><p>${esc(s[2])}</p><div class="chips">${s[3].map((c) => `<span>${esc(c)}</span>`).join('')}</div></div></div>`).join('');
+  $('hist').innerHTML = t('hist').map((h) => `<div><strong>${h[0]}</strong><span>${esc(h[1])}</span></div>`).join('');
+  $('courses').innerHTML = t('courses').map((c) => `<div class="box"><b>${esc(c[0])}</b><p>${esc(c[1])}</p></div>`).join('');
+  $('steps').innerHTML = t('steps').map((s, i) => `<div><b>${i + 1}</b><p>${esc(s)}</p></div>`).join('');
+  const dirSel = $('a_dir'), keep = dirSel.selectedIndex;
+  dirSel.innerHTML = t('courses').map((c) => `<option>${esc(c[0])}</option>`).join(''); dirSel.selectedIndex = Math.max(0, keep);
+  $('adminClose').setAttribute('aria-label', lang === 'ru' ? 'Закрыть' : lang === 'en' ? 'Close' : 'Yopish');
+  setMode(mode, true);
+  renderCats(); renderTracks(); renderEvents(); renderContact(); renderMuseum();
+  if (!$('adm').hidden) renderAdmin();
+}
+function renderCats() {
+  $('cats').innerHTML = Object.entries(t('cats')).map(([k, v]) => `<button class="pill" aria-pressed="${k === cat}" data-cat="${k}">${esc(v)}</button>`).join('');
+}
+const WAVE = [8, 14, 20, 12, 24, 16, 10, 22, 14, 18, 9, 20, 13, 7].map((h) => `<i style="height:${h}px"></i>`).join('');
+function renderTracks() {
+  const q = $('q').value.trim().toLowerCase();
+  const rows = DATA.tracks.filter((x) => (cat === 'all' || x.cat === cat || (cat === 'video' && x.kind === 'video')) && (!q || (tr(x.title) + ' ' + tr(x.who)).toLowerCase().includes(q)));
+  $('tracks').innerHTML = rows.length ? rows.map((x) => {
+    const on = playing === x.id, url = x.file && x.file.id ? '/_blob/' + encodeURIComponent(x.file.id) : '';
+    return `<div class="trk${on ? ' on' : ''}"><button class="play" data-id="${esc(x.id)}" aria-pressed="${on}" aria-label="${esc(t('listen'))}: ${esc(tr(x.title))}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${on ? '<rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/>' : '<polygon points="7 4 20 12 7 20"/>'}</svg></button><div class="m"><b>${esc(tr(x.title))}</b><span>${esc(tr(x.who))}</span></div><span class="wave" aria-hidden="true">${WAVE}</span><span class="tag">${esc(t('cats')[x.cat] || '')}</span><span class="tag">${esc(t('kinds')[x.kind] || '')}</span>${on && url ? `<div class="player"><video src="${url}" controls autoplay playsinline></video></div>` : ''}</div>`;
+  }).join('') : `<div class="empty">${esc(t('nothing'))}</div>`;
+}
+function renderEvents() {
+  const today = new Date(); const ymd = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+  const list = [...DATA.events].filter((e) => !e.date || e.date >= ymd).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  $('events').innerHTML = list.length ? list.map((e) => {
+    const [, m, d] = String(e.date || '').split('-');
+    return `<div class="ev"><div class="d"><strong>${esc(+d || '')}</strong><small>${esc(t('months')[(+m || 1) - 1])}</small></div><div><b>${esc(tr(e.title))}</b><span>${esc(tr(e.place))}</span></div></div>`;
+  }).join('') : `<div class="empty">${esc(t('noEvents'))}</div>`;
+}
+function renderContact() {
+  const c = DATA.contact || DEF.contact;
+  document.querySelectorAll('[data-c]').forEach((el) => {
+    const k = el.dataset.c;
+    if (['telegram', 'instagram', 'youtube', 'facebook'].includes(k)) { el.href = safeUrl(c[k]); if (el.href.endsWith('#')) el.removeAttribute('target'); else el.target = '_blank'; }
+    else el.textContent = tr(c[k]);
+  });
+}
+function setMode(m, quiet) {
+  mode = m; document.documentElement.dataset.mode = m;
+  $('dayImg').style.opacity = m === 'day' ? '1' : '0'; $('nightImg').style.opacity = m === 'night' ? '1' : '0';
+  const b = $('mode'); b.querySelector('span').textContent = m === 'day' ? t('night') : t('day');
+  b.setAttribute('aria-label', m === 'day' ? t('toNight') : t('toDay'));
+  b.querySelector('svg').innerHTML = m === 'day' ? '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>' : '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+  if (!quiet) try { localStorage.setItem('bx-mode', m); } catch (e) {}
+  if (typeof setPanoMode === 'function') { setPanoMode(m); placeDoor(); }
+}
+
+// ================= events =================
+$('mode').addEventListener('click', () => setMode(mode === 'day' ? 'night' : 'day'));
+document.querySelectorAll('.lang').forEach((b) => b.addEventListener('click', () => { lang = b.dataset.lang; try { localStorage.setItem('bx-lang', lang); } catch (e) {} renderStatic(); }));
+$('cats').addEventListener('click', (e) => { const b = e.target.closest('[data-cat]'); if (!b) return; cat = b.dataset.cat; renderCats(); renderTracks(); });
+$('q').addEventListener('input', renderTracks);
+$('tracks').addEventListener('click', (e) => {
+  const b = e.target.closest('.play'); if (!b) return; const id = b.dataset.id;
+  playing = playing === id ? '' : id; renderTracks();
+  const x = DATA.tracks.find((y) => y.id === id);
+  if (playing && !(x.file && x.file.id)) say('«' + tr(x.title) + '» — ' + t('nofile'));
+});
+const toast = $('toast'); let tt = 0;
+function say(msg) { toast.textContent = msg; toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 2800); }
+function formOk(id) {
+  const f = $(id);
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const bad = [...f.querySelectorAll('[required]')].find((x) => !x.value.trim());
+    if (bad) { bad.focus(); say(t('fill') + ': ' + bad.closest('label').querySelector('span').textContent); return; }
+    f.classList.add('sent'); f.reset(); setTimeout(() => f.classList.remove('sent'), 6000);
+  });
+}
+formOk('applyForm'); formOk('contactForm');
+// active menu item while scrolling
+const navLinks = [...document.querySelectorAll('#nav a')];
+const io = new IntersectionObserver((ents) => {
+  ents.forEach((en) => { if (en.isIntersecting) navLinks.forEach((a) => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + en.target.id))); });
+}, { rootMargin: '-40% 0px -55% 0px' });
+document.querySelectorAll('main .sec').forEach((s) => io.observe(s));
+
+// ================= database + admin =================
+let db = null, assets = null, dbTried = false;
+async function connect() {
+  if (dbTried) return db; dbTried = true;
+  try { db = window.claude && await window.claude.use('db'); } catch (e) { db = null; }
+  if (!db) return null;
+  try { assets = await window.claude.use('assets'); } catch (e) { assets = null; }
+  const live = (name, apply) => {
+    try {
+      db.collection(name).onSnapshot((snap) => {
+        if (snap.metadata && snap.metadata.fromCache && !snap.docs.length) return;
+        apply(snap.docs.map((d) => ({ id: d.id, ...d.data() })));
+      }, () => {});
+    } catch (e) {}
+  };
+  live('events', (rows) => { if (rows.length || adminTouched.events) { DATA.events = rows; renderEvents(); if (!$('adm').hidden) renderAdmin(); } });
+  live('tracks', (rows) => { if (rows.length || adminTouched.tracks) { DATA.tracks = rows.sort((a, b) => (a.order || 0) - (b.order || 0)); renderTracks(); if (!$('adm').hidden) renderAdmin(); } });
+  live('config', (rows) => { cfgLoaded = true; adminCfg = rows.find((r) => r.id === 'admin') || null; if (!$('adm').hidden && !authed) renderAdmin(); const c = rows.find((r) => r.id === 'contact'); if (c) { DATA.contact = c; renderContact(); if (!$('adm').hidden) renderAdmin(); } });
+  return db;
+}
+const adminTouched = { events: false, tracks: false };
+let adminCfg = null, cfgLoaded = false, authed = false;
+try { authed = sessionStorage.getItem('bx-admin') === '1'; } catch (e) {}
+async function sha(txt) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(txt)); return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join(''); }
+function renderLogin() {
+  $('admTabs').hidden = true; $('adminOut').hidden = true;
+  let h = '';
+  if (!db) h = `<div class="msg err">${esc(t('a_noDb'))}</div>`;
+  else if (!cfgLoaded) h = `<div class="msg">${esc(t('a_wait'))}</div>`;
+  else if (!adminCfg) h = `<form id="loginForm" data-mode="set"><h3>${esc(t('l_setH'))}</h3><p style="margin:0;font-size:14px;color:var(--mute)">${esc(t('l_setP'))}</p><label>${esc(t('l_login'))}<input name="login" value="uzbekiton" autocomplete="username" required></label><label>${esc(t('l_pass'))}<input name="pass" type="password" autocomplete="new-password" minlength="8" required></label><label>${esc(t('l_pass2'))}<input name="pass2" type="password" autocomplete="new-password" minlength="8" required></label><div class="act"><button class="pri" type="submit">${esc(t('l_setB'))}</button></div></form>`;
+  else h = `<form id="loginForm" data-mode="in"><h3>${esc(t('l_inH'))}</h3><label>${esc(t('l_login'))}<input name="login" autocomplete="username" required></label><label>${esc(t('l_pass'))}<input name="pass" type="password" autocomplete="current-password" required></label><div class="act"><button class="pri" type="submit">${esc(t('l_inB'))}</button></div></form>`;
+  $('admBody').innerHTML = h;
+}
+$('admBody').addEventListener('submit', async (e) => {
+  if (e.target.id !== 'loginForm') return; e.preventDefault(); e.stopImmediatePropagation();
+  const f = e.target, lg = f.elements.login.value.trim(), pw = f.elements.pass.value;
+  if (f.dataset.mode === 'set') {
+    if (pw.length < 8) { say(t('l_short')); return; }
+    if (pw !== f.elements.pass2.value) { say(t('l_mismatch')); return; }
+    const salt = crypto.getRandomValues(new Uint32Array(4)).join('-');
+    const rec = { login: lg, salt, hash: await sha(salt + '|' + pw) };
+    try { await db.doc('config/admin').set(rec); } catch (err) { say(t('a_denied')); return; }
+    adminCfg = rec; say(t('l_setOk'));
+  } else {
+    const ok = adminCfg && lg === adminCfg.login && (await sha(adminCfg.salt + '|' + pw)) === adminCfg.hash;
+    if (!ok) { say(t('l_bad')); f.elements.pass.value = ''; f.elements.pass.focus(); return; }
+  }
+  authed = true; try { sessionStorage.setItem('bx-admin', '1'); } catch (err) {} renderAdmin();
+}, true);
+async function openAdmin() { $('adm').hidden = false; renderAdmin(); await connect(); renderAdmin(); const first = $('adm').querySelector('input'); (first || $('adminClose')).focus(); }
+let atab = 'events', editing = null;
+$('adminClose').addEventListener('click', () => { $('adm').hidden = true; if (location.hash === '#admin') history.replaceState(null, '', location.pathname + location.search); });
+$('adminOut').addEventListener('click', () => { authed = false; try { sessionStorage.removeItem('bx-admin'); } catch (e) {} renderAdmin(); });
+$('adm').addEventListener('click', (e) => { if (e.target === $('adm')) $('adminClose').click(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('adm').hidden) $('adminClose').click(); });
+function inp(name, label, val, type) { return `<label>${esc(label)}<input name="${name}" type="${type || 'text'}" value="${esc(val || '')}"></label>`; }
+function tri(name, label, o) { o = o || {}; return `<div class="g3">${inp(name + '_uz', label + ' (UZ)', o.uz)}${inp(name + '_ru', label + ' (RU)', o.ru)}${inp(name + '_en', label + ' (EN)', o.en)}</div>`; }
+function renderAdmin() {
+  if (!authed) { renderLogin(); return; }
+  $('admTabs').hidden = false; $('adminOut').hidden = false;
+  $('admTabs').innerHTML = [['events', t('a_events')], ['tracks', t('a_tracks')], ['contact', t('a_contact')]].map(([k, v]) => `<button role="tab" aria-selected="${k === atab}" data-tab="${k}">${esc(v)}</button>`).join('');
+  let h = `<div class="msg${db ? '' : ' err'}">${esc(db ? t('a_hint') : t('a_noDb'))}</div>`;
+  if (atab === 'events' || atab === 'tracks') {
+    const list = atab === 'events' ? DATA.events : DATA.tracks;
+    h += list.length ? list.map((x) => `<div class="row"><div class="m"><b>${esc(tr(x.title))}</b><span>${atab === 'events' ? esc(x.date) + ' · ' + esc(tr(x.place)) : esc(tr(x.who)) + ' · ' + esc(t('cats')[x.cat] || '') + (x.file && x.file.id ? ' · ' + esc(t('a_hasfile')) : '')}</span></div><button class="sm" data-edit="${esc(x.id)}">${esc(t('a_edit'))}</button><button class="sm del" data-del="${esc(x.id)}">${esc(t('a_del'))}</button></div>`).join('') : `<p>${esc(t('a_empty'))}</p>`;
+    const cur = (editing && list.find((x) => x.id === editing)) || {};
+    h += `<form id="admForm"><h3>${esc(editing ? t('a_edit') : t('a_add'))}</h3>`;
+    if (atab === 'events') h += inp('date', t('a_date'), cur.date, 'date') + tri('title', t('a_title'), cur.title) + tri('place', t('a_place'), cur.place);
+    else h += tri('title', t('a_title'), cur.title) + tri('who', t('a_who'), cur.who) +
+      `<div class="g3"><label>${esc(t('a_cat'))}<select name="cat">${['hero', 'love', 'terma'].map((c) => `<option value="${c}"${cur.cat === c ? ' selected' : ''}>${esc(t('cats')[c])}</option>`).join('')}</select></label><label>${esc(t('a_kind'))}<select name="kind">${['audio', 'video'].map((c) => `<option value="${c}"${cur.kind === c ? ' selected' : ''}>${esc(t('kinds')[c])}</option>`).join('')}</select></label><label>${esc(t('a_file'))}<input name="file" type="file" accept="video/*"></label></div>`;
+    h += `<div class="act"><button class="pri" type="submit">${esc(t('a_save'))}</button>${editing ? `<button type="button" data-cancel>${esc(t('a_cancel'))}</button>` : ''}</div></form>`;
+  } else {
+    const c = DATA.contact || DEF.contact;
+    h += `<form id="admForm"><h3>${esc(t('a_contact'))}</h3>${tri('address', t('a_address'), c.address)}${tri('hours', t('a_hours'), c.hours)}<div class="g3">${inp('phone', t('a_phone'), c.phone)}${inp('email', t('a_email'), c.email, 'email')}</div><p style="margin:4px 0 0;font-size:13px;font-weight:600">${esc(t('a_links'))}</p><div class="g3">${inp('telegram', 'Telegram', c.telegram, 'url')}${inp('instagram', 'Instagram', c.instagram, 'url')}${inp('youtube', 'YouTube', c.youtube, 'url')}</div><div class="g3">${inp('facebook', 'Facebook', c.facebook, 'url')}</div><div class="act"><button class="pri" type="submit">${esc(t('a_save'))}</button></div></form>`;
+  }
+  $('admBody').innerHTML = h;
+}
+$('admTabs').addEventListener('click', (e) => { const b = e.target.closest('[data-tab]'); if (!b) return; atab = b.dataset.tab; editing = null; renderAdmin(); });
+$('admBody').addEventListener('click', async (e) => {
+  const ed = e.target.closest('[data-edit]'), dl = e.target.closest('[data-del]');
+  if (e.target.closest('[data-cancel]')) { editing = null; renderAdmin(); return; }
+  if (ed) { editing = ed.dataset.edit; renderAdmin(); $('admForm').scrollIntoView({ behavior: reduce.matches ? 'auto' : 'smooth' }); return; }
+  if (dl) {
+    if (!db) { say(t('a_noDb')); return; }
+    if (!confirmDel(dl)) return;
+    try { await db.doc(atab + '/' + dl.dataset.del).delete(); adminTouched[atab] = true; say(t('a_deleted')); } catch (err) { say(t('a_denied')); }
+  }
+});
+// two-step delete without window.confirm (blocked in the viewer)
+function confirmDel(btn) {
+  if (btn.dataset.sure) return true;
+  btn.dataset.sure = '1'; btn.textContent = t('a_confirm'); setTimeout(() => { if (btn.isConnected) { delete btn.dataset.sure; btn.textContent = t('a_del'); } }, 3500);
+  return false;
+}
+$('admBody').addEventListener('submit', async (e) => {
+  e.preventDefault(); const f = e.target, v = (n) => (f.elements[n] ? f.elements[n].value.trim() : '');
+  const three = (n) => ({ uz: v(n + '_uz'), ru: v(n + '_ru'), en: v(n + '_en') });
+  if (!db) { say(t('a_noDb')); return; }
+  try {
+    if (atab === 'contact') {
+      await db.doc('config/contact').set({ address: three('address'), hours: three('hours'), phone: v('phone'), email: v('email'), telegram: v('telegram'), instagram: v('instagram'), youtube: v('youtube'), facebook: v('facebook') });
+    } else {
+      if (!v('title_uz')) { say(t('a_req')); f.elements.title_uz.focus(); return; }
+      const id = editing || Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      const list = atab === 'events' ? DATA.events : DATA.tracks, prev = list.find((x) => x.id === id) || {};
+      let doc;
+      if (atab === 'events') doc = { date: v('date'), title: three('title'), place: three('place') };
+      else {
+        doc = { title: three('title'), who: three('who'), cat: v('cat'), kind: v('kind'), order: prev.order || Date.now() };
+        if (prev.file) doc.file = prev.file;
+        const file = f.elements.file && f.elements.file.files[0];
+        if (file) {
+          if (!assets) { say(t('a_noUpload')); return; }
+          say(t('a_uploading'));
+          const up = await assets.upload(file); doc.file = { id: up.id }; doc.kind = 'video';
+        }
+      }
+      await db.doc(atab + '/' + id).set(doc); adminTouched[atab] = true; editing = null;
+    }
+    say(t('a_saved'));
+  } catch (err) { say(err && err.message && /unsupported/.test(err.code || '') ? err.message : t('a_denied')); }
+});
+
+// ================= O‘tov-muzey (opens from the hero door) =================
+const IMG = { w: 1672, h: 941 }, DOOR = { day: { x: 975, y: 368, w: 205, h: 285 }, night: { x: 995, y: 405, w: 175, h: 270 } };
+function placeDoor() {
+  const hr = $('bosh'), W = hr.clientWidth, H = hr.clientHeight, sc = Math.max(W / IMG.w, H / IMG.h);
+  const px = W < 760 ? 0.66 : 0.5; hr.querySelectorAll('img').forEach((im) => { im.style.objectPosition = px * 100 + '% 70%'; });
+  const ox = (W - IMG.w * sc) * px, oy = (H - IMG.h * sc) * 0.7, d = DOOR[mode], b = $('door');
+  Object.assign(b.style, { left: ox + d.x * sc + 'px', top: oy + d.y * sc + 'px', width: d.w * sc + 'px', height: d.h * sc + 'px' });
+}
+addEventListener('resize', placeDoor);
+const P = 6080, TH = 1520, START = 1500, DOOR_IN = { x: 4500, y: 880 };
+const ITEMS = [{ x: 400, y: 1190, k: 'dombra' }, { x: 720, y: 1150, k: 'doira' }, { x: 2060, y: 1150 }, { x: 2550, y: 1190 }, { x: 2860, y: 960 }, { x: 3330, y: 1010 }, { x: 6030, y: 1190, k: 'dutor' }];
+const R = 10, CH = 2 * Math.PI * R * TH / P, HALF = Math.atan(CH / 2 / R), BASE_FOV = 70;
+const TT = window.THREE;
+let pano = null, panoImg = null, texMode = '', panoLoading = null, inside = false, focus = -1, focusAt = null, leaving = false;
+let cam = { yaw: START, pitch: 0, z: 1 }, tgt = { yaw: START, pitch: 0, z: 1 }, vel = 0, mouse = null, drag = null, loopId = 0, viewer = null;
+const SPOTS = ITEMS.map((it, i) => ({ x: it.x, y: it.y, i })).concat([{ x: DOOR_IN.x, y: DOOR_IN.y, exit: true }]);
+function renderMuseum() {
+  $('spots').innerHTML = SPOTS.map((sp, n) => `<button class="spot${sp.exit ? ' exit' : ''}" data-n="${n}"><i></i><b>${esc(sp.exit ? t('exitLbl') : t('items')[sp.i][1])}</b></button>`).join('');
+  [...$('spots').children].forEach((b) => b.setAttribute('aria-label', b.textContent));
+  $('ihint').textContent = t('ihint'); $('inside').setAttribute('aria-label', t('museum'));
+  if (focus >= 0) fillCard(focus);
+  placeDoor();
+}
+$('spots').addEventListener('click', (e) => { const b = e.target.closest('.spot'); if (!b) return; const sp = SPOTS[+b.dataset.n]; sp.exit ? leaveByDoor() : goTo(sp.i); });
+const LAMPS = [{ x: 3160, y: 250, r: 760 }, { x: 792, y: 740, r: 420 }, { x: 2488, y: 730, r: 330 }, { x: 5760, y: 740, r: 420 }, { x: 3250, y: 700, r: 300 }, { x: 4920, y: 700, r: 300 }];
+const DOORWAY = { x: 4356, y: 615, w: 296, h: 525 };
+function buildTexture(m) {
+  const c = document.createElement('canvas'); c.width = P; c.height = TH; const g = c.getContext('2d');
+  g.drawImage(panoImg, 0, 0, P, TH);
+  if (m === 'night') {
+    g.globalCompositeOperation = 'multiply'; g.fillStyle = 'rgb(66,68,108)'; g.fillRect(0, 0, P, TH);
+    g.globalCompositeOperation = 'screen';
+    for (const L of LAMPS) for (const dx of [0, -P, P]) {
+      const gr = g.createRadialGradient(L.x + dx, L.y, 0, L.x + dx, L.y, L.r);
+      gr.addColorStop(0, 'rgba(255,190,110,.62)'); gr.addColorStop(.35, 'rgba(240,150,70,.28)'); gr.addColorStop(1, 'rgba(240,150,70,0)');
+      g.fillStyle = gr; g.fillRect(L.x + dx - L.r, L.y - L.r, L.r * 2, L.r * 2);
+    }
+    g.globalCompositeOperation = 'source-over';
+    const d = DOORWAY, sky = g.createLinearGradient(0, d.y, 0, d.y + d.h);
+    sky.addColorStop(0, '#070b1e'); sky.addColorStop(.55, '#111a36'); sky.addColorStop(1, '#0c1410');
+    g.fillStyle = sky; g.fillRect(d.x, d.y, d.w, d.h);
+    g.fillStyle = '#05070f'; g.beginPath(); g.moveTo(d.x, d.y + d.h * .52);
+    for (let k = 0; k <= 8; k++) g.lineTo(d.x + d.w * k / 8, d.y + d.h * (.4 + .12 * Math.abs(Math.sin(k * 1.7))));
+    g.lineTo(d.x + d.w, d.y + d.h); g.lineTo(d.x, d.y + d.h); g.fill();
+    g.fillStyle = '#fff';
+    for (let k = 0; k < 40; k++) { g.globalAlpha = .3 + (k % 5) * .14; g.fillRect(d.x + (k * 53) % d.w, d.y + (k * 37) % (d.h * .38), 2, 2); }
+    g.globalAlpha = 1; g.fillStyle = '#e9e4cf'; g.beginPath(); g.arc(d.x + d.w * .72, d.y + d.h * .12, 12, 0, 7); g.fill();
+  }
+  return c;
+}
+function initPano() {
+  if (panoLoading || !TT) return panoLoading;
+  panoLoading = (async () => {
+    panoImg = await new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = 'img/yurt-360.webp'; });
+    const renderer = new TT.WebGLRenderer({ canvas: $('pano'), antialias: true });
+    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); renderer.outputEncoding = TT.sRGBEncoding;
+    const scene = new TT.Scene(), camera = new TT.PerspectiveCamera(BASE_FOV, 1, 0.1, 100);
+    const tex = new TT.CanvasTexture(buildTexture(mode)); tex.encoding = TT.sRGBEncoding; tex.wrapS = TT.RepeatWrapping; tex.repeat.x = -1;
+    tex.anisotropy = renderer.capabilities.getMaxAnisotropy(); texMode = mode;
+    scene.add(new TT.Mesh(new TT.CylinderGeometry(R, R, CH, 180, 1, true), new TT.MeshBasicMaterial({ map: tex, side: TT.BackSide })));
+    pano = { renderer, scene, camera, tex };
+  })().catch(() => { panoLoading = null; });
+  return panoLoading;
+}
+function setPanoMode(m) { if (!pano || texMode === m) return; pano.tex.image = buildTexture(m); pano.tex.needsUpdate = true; texMode = m; }
+const ang = (x) => 2 * Math.PI * (1 - x / P);
+const near = (x, ref) => x + Math.round((ref - x) / P) * P;
+const v3 = TT ? new TT.Vector3() : null;
+function pxToTex(dx, z) { const st = $('inside'), w = st.clientWidth, h = st.clientHeight; const vf = BASE_FOV / z * Math.PI / 180, hf = 2 * Math.atan(Math.tan(vf / 2) * w / h); return dx / w * hf / (2 * Math.PI) * P; }
+const pitchOf = (y) => (0.5 - y / TH) * 2.2;
+function frame() {
+  loopId = requestAnimationFrame(frame);
+  if (!pano) return;
+  const st = $('inside'), w = st.clientWidth, h = st.clientHeight, { renderer, camera, scene } = pano;
+  const pr = renderer.getPixelRatio();
+  if (renderer.domElement.width !== Math.round(w * pr) || renderer.domElement.height !== Math.round(h * pr)) renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  if (focus < 0 && !leaving) {
+    if (mouse && !drag) { const m = mouse.x; const a = Math.abs(m) > 0.45 ? Math.sign(m) * (Math.abs(m) - 0.45) / 0.55 : 0; vel += (a * 16 - vel) * 0.12; tgt.pitch = -mouse.y * 0.8; }
+    else if (!drag) vel *= 0.9;
+    tgt.yaw += vel / cam.z;
+  }
+  const k = reduce.matches ? 1 : (focus >= 0 || leaving ? 0.07 : 0.16);
+  tgt.yaw = near(tgt.yaw, cam.yaw);
+  cam.yaw += (tgt.yaw - cam.yaw) * k; cam.pitch += (tgt.pitch - cam.pitch) * k; cam.z += (tgt.z - cam.z) * k;
+  if (Math.abs(cam.yaw) > 2 * P) { const d = cam.yaw - (((cam.yaw % P) + P) % P); cam.yaw -= d; tgt.yaw -= d; }
+  camera.fov = BASE_FOV / cam.z; camera.updateProjectionMatrix();
+  const room = Math.max(0, HALF - (camera.fov * Math.PI / 180) / 2);
+  const ph = Math.max(-room, Math.min(room, cam.pitch * room));
+  const a = ang(cam.yaw);
+  camera.lookAt(Math.sin(a) * Math.cos(ph), Math.sin(ph), Math.cos(a) * Math.cos(ph));
+  renderer.render(scene, camera);
+  const btns = $('spots').children;
+  for (let n = 0; n < SPOTS.length; n++) {
+    const sp = SPOTS[n], aa = ang(sp.x); v3.set(R * Math.sin(aa), CH * (0.5 - sp.y / TH), R * Math.cos(aa)).project(camera); const b = btns[n];
+    const sx = (v3.x + 1) / 2 * w, sy = (1 - v3.y) / 2 * h;
+    b.style.left = sx + 'px'; b.style.top = sy + 'px'; b.style.visibility = v3.z > 1 || sx < -60 || sx > w + 60 ? 'hidden' : 'visible';
+  }
+}
+function fillCard(i) {
+  const it = ITEMS[i], tx = t('items')[i];
+  $('ctag').textContent = tx[0]; $('cname').textContent = tx[1]; $('ctext').textContent = tx[2]; $('cmore').textContent = it.k ? t('drag3d') : t('moveAway');
+}
+function goTo(i) {
+  const it = ITEMS[i], w = $('inside').clientWidth, wide = w > 700, z = 2.2;
+  focus = i; focusAt = mouse ? { ...mouse } : null; vel = 0;
+  tgt = { yaw: near(it.x, cam.yaw) + (wide ? pxToTex(210, z) : 0), pitch: pitchOf(it.y) + (wide ? 0 : 0.35), z };
+  fillCard(i); $('inside').classList.add('focus');
+  const cv = $('cv'), cr = $('crop');
+  if (it.k && window.Baxshi3D) {
+    cv.style.display = 'block'; cr.style.display = 'none';
+    if (!viewer) viewer = window.Baxshi3D.mount(cv, { kind: it.k, pad: 1.2 }); else viewer.setKind(it.k);
+  } else {
+    cv.style.display = 'none'; cr.style.display = 'block';
+    const W = 760, H = 500; cr.width = W; cr.height = H; const g = cr.getContext('2d');
+    const src = pano ? pano.tex.image : panoImg; const sw = 640, sh = 420;
+    g.drawImage(src, Math.max(0, Math.min(P - sw, it.x - sw / 2)), Math.max(0, Math.min(TH - sh, it.y - sh * 0.6)), sw, sh, 0, 0, W, H);
+  }
+}
+function unfocus() {
+  if (focus < 0) return; const it = ITEMS[focus]; focus = -1; $('inside').classList.remove('focus');
+  tgt = { yaw: near(it.x, cam.yaw), pitch: 0, z: 1 };
+}
+async function enter() {
+  if (inside) return; inside = true;
+  const el = $('inside'); el.hidden = false; requestAnimationFrame(() => el.classList.add('on'));
+  document.body.style.overflow = 'hidden';
+  await initPano(); setPanoMode(mode);
+  cam = { yaw: START, pitch: 0, z: 1.8 }; tgt = { yaw: START, pitch: 0, z: 1 }; vel = 0; leaving = false; focus = -1; el.classList.remove('focus');
+  cancelAnimationFrame(loopId); loopId = requestAnimationFrame(frame);
+  el.focus && el.querySelector('.spot') && el.querySelector('.spot').focus({ preventScroll: true });
+}
+function exit() {
+  if (!inside) return; inside = false; leaving = false;
+  const el = $('inside'); el.classList.remove('on', 'focus'); focus = -1;
+  setTimeout(() => { el.hidden = true; cancelAnimationFrame(loopId); }, reduce.matches ? 0 : 450);
+  document.body.style.overflow = ''; $('door').focus({ preventScroll: true });
+}
+function leaveByDoor() {
+  unfocus(); leaving = true; vel = 0;
+  tgt = { yaw: near(DOOR_IN.x, cam.yaw), pitch: pitchOf(DOOR_IN.y), z: 3.6 };
+  setTimeout(exit, reduce.matches ? 0 : 900);
+}
+$('door').addEventListener('click', enter);
+const pv = $('pano');
+pv.addEventListener('pointermove', (e) => {
+  const r = pv.getBoundingClientRect();
+  mouse = { x: (e.clientX - r.left) / r.width * 2 - 1, y: (e.clientY - r.top) / r.height * 2 - 1 };
+  if (drag) { tgt.yaw -= pxToTex(e.clientX - drag.x, cam.z); tgt.pitch = Math.max(-1, Math.min(1, tgt.pitch + (e.clientY - drag.y) / r.height * 2)); drag.moved += Math.abs(e.clientX - drag.x); drag.x = e.clientX; drag.y = e.clientY; vel = 0; return; }
+  if (focus >= 0 && e.pointerType === 'mouse') {
+    if (!focusAt) focusAt = { ...mouse };
+    if (Math.hypot((mouse.x - focusAt.x) * r.width / 2, (mouse.y - focusAt.y) * r.height / 2) > 60) unfocus();
+  }
+});
+pv.addEventListener('pointerleave', () => { mouse = null; });
+pv.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, moved: 0 }; pv.setPointerCapture(e.pointerId); pv.classList.add('grab'); });
+pv.addEventListener('pointerup', () => { const was = drag; drag = null; pv.classList.remove('grab'); if (was && was.moved < 6 && focus >= 0) unfocus(); });
+document.addEventListener('keydown', (e) => {
+  if (!inside) return;
+  if (e.key === 'Escape') { focus >= 0 ? unfocus() : exit(); }
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { unfocus(); tgt.yaw += (e.key === 'ArrowLeft' ? -1 : 1) * 420; }
+});
+
+renderStatic();
+setTimeout(connect, 400);
+function hashAdmin() { if (location.hash === '#admin' && $('adm').hidden) openAdmin(); }
+addEventListener('hashchange', hashAdmin); setTimeout(hashAdmin, 300);
+setTimeout(initPano, 1500);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
